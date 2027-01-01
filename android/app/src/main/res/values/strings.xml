@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Student Focus OS</string>
+    <string name="accessibility_description">Watches the current app during a focus session so restricted apps can be sent home, and covers unapproved YouTube surfaces. It does not read passwords.</string>
+    <string name="widget_desc">Study status</string>
+    <string name="widget_focus">Focus timer</string>
+    <string name="widget_clock">Clock</string>
+    <string name="widget_progress">Study progress</string>
+    <string name="widget_task">Study task</string>
+</resources>

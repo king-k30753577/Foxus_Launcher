@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "blockedPackages": [],
+  "allowedPackages": [],
+  "blockedDomains": ["instagram.com", "tiktok.com", "reddit.com"],
+  "blockedCategories": [],
+  "youtube": {
+    "channels": [
+      {"id": "UC4a-Gbdw7vOaccHmFo40b9g", "label": "Khan Academy"},
+      {"id": "UCX6b17PVsYBQ0ip5gyeme-Q", "label": "CrashCourse"},
+      {"id": "UCEBb1b_L6zDS3xTUrIALZOw", "label": "MIT OpenCourseWare"},
+      {"id": "UCYO_jab_esuFRV4b17AJtAw", "label": "3Blue1Brown"},
+      {"id": "UCsXVk37bltHxD1rDPwtNM8Q", "label": "Kurzgesagt"}
+    ],
+    "videos": [],
+    "playlists": []
+  },
+  "schedules": [
+    {"id": "evening", "days": [1, 2, 3, 4, 5], "start": "18:00", "end": "21:00", "profile": "study"}
+  ],
+  "focusProfiles": [
+    {
+      "id": "study",
+      "blockedCategories": ["GAME", "SOCIAL", "VIDEO", "ENTERTAINMENT"],
+      "blockedPackages": [],
+      "allowedPackages": []
+    }
+  ]
+}

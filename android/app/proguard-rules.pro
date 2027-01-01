@@ -1,0 +1,3 @@
+-keep class os.student.focus.data.** { *; }
+-keepattributes *Annotation*
+-dontwarn kotlinx.serialization.**
